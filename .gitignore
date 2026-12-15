@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+outputs/.jupyter_runtime/
+outputs/.matplotlib/
+*.pyc
+scripts/
+.vscode/
+Integrated Retail Analytics for Store Optimization.ipynb
+Evaluation Criteria of Project.md
+Project Description.md
